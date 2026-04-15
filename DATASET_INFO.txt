@@ -1,0 +1,26 @@
+Dataset and data requirements for NeuroGaze
+
+1. No packaged training dataset is required to run the prototype.
+   - The app uses a live webcam feed as its primary input.
+   - Session outputs are generated at runtime as:
+     - session_data.csv
+     - session_data.sqlite
+
+2. Included data folder
+   - data/.gitkeep
+   - This is only a placeholder so you can add sample videos, screenshots, or synthetic gaze traces later.
+
+3. Optional external data or model assets
+   - shape_predictor_68_face_landmarks.dat
+   - Only needed if you want the dlib fallback in src/face_tracker.py.
+   - Put it in the project root:
+     C:\Users\panwa\Desktop\neuro gaze\shape_predictor_68_face_landmarks.dat
+
+4. Optional example inputs you can add yourself
+   - Sample webcam recordings in .mp4 or .avi
+   - Calibration outputs such as calibration_matrix.json
+   - Synthetic gaze path CSV files for gesture testing
+
+5. Privacy note
+   - Raw video is not saved by default.
+   - Only derived telemetry is logged unless you add your own recording pipeline.

@@ -1,0 +1,20 @@
+Optional libraries and dependencies
+
+Optional Python packages
+- deepface>=0.0
+- pytest>=6.0
+
+Optional acceleration libraries already supported by the code or environment
+- tensorflow>=2.5
+- torch>=1.8
+
+Optional external asset
+- shape_predictor_68_face_landmarks.dat
+
+Install command
+- pip install -r requirements-optional.txt
+
+Notes
+- The current machine imports fer successfully.
+- deepface and pytest were not available from the configured package index here.
+- The application still runs without them.

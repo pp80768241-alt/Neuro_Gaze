@@ -1,0 +1,23 @@
+File extensions used in this project
+
+.py
+.txt
+.md
+.csv
+.sqlite
+.json
+.zip
+.dat
+.mp4
+.avi
+
+Notes
+- .py: Python source files
+- .txt: manifests and dependency listings
+- .md: documentation
+- .csv: session logs
+- .sqlite: SQLite database logs
+- .json: calibration matrix output
+- .zip: packaged archive
+- .dat: optional dlib landmark model file
+- .mp4/.avi: optional fallback or sample video inputs

@@ -1,0 +1,21 @@
+{
+  "profiles": {
+    "Prince Panwar": {
+      "name": "Prince Panwar",
+      "camera_index": 0,
+      "screen_width": 1920,
+      "screen_height": 1080,
+      "use_calibration": true,
+      "calibration_file": "C:\\Users\\panwa\\Desktop\\neuro gaze\\calibration_matrix.json"
+    }
+  },
+  "last_used_profile": "Prince Panwar",
+  "last_session": {
+    "name": "Prince Panwar",
+    "camera_index": 0,
+    "screen_width": 1920,
+    "screen_height": 1080,
+    "use_calibration": true,
+    "calibration_file": "C:\\Users\\panwa\\Desktop\\neuro gaze\\calibration_matrix.json"
+  }
+}

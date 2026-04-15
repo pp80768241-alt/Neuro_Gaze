@@ -1,0 +1,25 @@
+Core libraries and dependencies
+
+Python runtime
+- Python 3.8+
+
+Built-in modules used
+- argparse
+- collections
+- csv
+- json
+- pathlib
+- sqlite3
+- time
+- typing
+- unittest
+
+Third-party libraries used
+- opencv-python>=4.5
+- mediapipe>=0.8
+- numpy>=1.18
+- pandas>=1.0
+- fer>=25.0
+
+Install command
+- pip install -r requirements.txt

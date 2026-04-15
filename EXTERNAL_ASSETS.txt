@@ -1,0 +1,19 @@
+External assets you may need
+
+1. Webcam
+   - Required for the real-time live demo.
+
+2. Optional dlib landmark model
+   - File name: shape_predictor_68_face_landmarks.dat
+   - Location: project root
+   - Used only when MediaPipe is unavailable and you want dlib fallback support.
+
+3. Optional calibration output
+   - File name: calibration_matrix.json
+   - Produced by running:
+     python calibration.py --screen-width 1920 --screen-height 1080
+
+4. Optional fallback video
+   - Any .mp4 or .avi file
+   - Can be passed with:
+     python run_demo.py --fallback-video your_video.mp4

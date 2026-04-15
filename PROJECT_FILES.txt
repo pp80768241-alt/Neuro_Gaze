@@ -1,0 +1,39 @@
+NeuroGaze project files
+
+Root
+- calibration.py
+- Dockerfile
+- README.md
+- requirements.txt
+- requirements-optional.txt
+- run_demo.py
+- PROJECT_FILES.txt
+- DATASET_INFO.txt
+- FILE_EXTENSIONS.txt
+- LIBRARIES_CORE.txt
+- LIBRARIES_OPTIONAL.txt
+- EXTERNAL_ASSETS.txt
+- neurogaze-package.zip
+
+src
+- src/__init__.py
+- src/blink_detector.py
+- src/camera.py
+- src/face_tracker.py
+- src/gaze.py
+- src/gesture_recognizer.py
+- src/logger.py
+- src/multi_face.py
+- src/pupil_monitor.py
+- src/ui_overlay.py
+- src/utils.py
+
+tests
+- tests/conftest.py
+- tests/test_blink_detector.py
+- tests/test_gaze.py
+- tests/test_gesture_recognizer.py
+- tests/test_logger.py
+
+data
+- data/.gitkeep

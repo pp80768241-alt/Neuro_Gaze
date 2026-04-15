@@ -1,0 +1,5 @@
+opencv-python>=4.5
+mediapipe>=0.8
+numpy>=1.18
+pandas>=1.0
+fer>=25.0
